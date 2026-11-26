@@ -1,0 +1,63 @@
+{
+  "cli_version": "0.11.4",
+  "checkpoint_id": "01M8CHFNYF1J6X5VF76X1ET8MC",
+  "session_id": "2cba3188-72c3-4d92-a8d6-b5edc2c3b4ed",
+  "strategy": "manual-commit",
+  "created_at": "2026-11-26T18:22:03.704932Z",
+  "branch": "main",
+  "checkpoints_count": 1,
+  "save_step_count": 1,
+  "files_touched": [
+    "app/static/js/overview.js"
+  ],
+  "agent": "Antigravity",
+  "model": "",
+  "turn_id": "b82bada32805",
+  "session_metrics": {
+    "turn_count": 1
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-11-26T18:22:03.6855252Z",
+    "agent_lines": 0,
+    "agent_removed": 0,
+    "human_added": 0,
+    "human_modified": 0,
+    "human_removed": 2,
+    "total_committed": 0,
+    "total_lines_changed": 2,
+    "agent_percentage": 0,
+    "metric_version": 2
+  },
+  "prompt_attributions": [
+    {
+      "checkpoint_number": 1,
+      "user_lines_added": 561,
+      "user_lines_removed": 280,
+      "agent_lines_added": 0,
+      "agent_lines_removed": 0,
+      "user_added_per_file": {
+        "app/static/css/gauntlet.css": 161,
+        "app/static/js/overview.js": 2,
+        "app/templates/base.html": 128,
+        "app/templates/overview.html": 3,
+        "docs/demo-script.md": 129,
+        "hackathon.md": 138
+      },
+      "user_removed_per_file": {
+        "app/static/css/gauntlet.css": 78,
+        "app/static/js/overview.js": 2,
+        "app/templates/base.html": 128,
+        "app/templates/overview.html": 3,
+        "docs/demo-script.md": 33,
+        "hackathon.md": 36
+      }
+    },
+    {
+      "checkpoint_number": 2,
+      "user_lines_added": 0,
+      "user_lines_removed": 0,
+      "agent_lines_added": 561,
+      "agent_lines_removed": 280
+    }
+  ]
+}
