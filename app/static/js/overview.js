@@ -65,11 +65,11 @@ function renderTable(runs) {
           <a href="/runs/${encodeURIComponent(run.run_id)}" translate="no" title="Open inspector for ${escapeHtml(run.run_id)}">
             ${escapeHtml(run.run_id)}
           </a>
-          <button class="icon-btn" style="width:24px;height:24px;border-radius:6px;padding:0" type="button" data-copy="${escapeHtml(run.run_id)}" aria-label="Copy run ID">
+          <button class="icon-btn-inline" type="button" data-copy="${escapeHtml(run.run_id)}" aria-label="Copy run ID" title="Copy run ID">
             <svg class="i" style="width:11px;height:11px"><use href="#i-copy"/></svg>
           </button>
         </span>
-        <span class="ag">${escapeHtml(run.subject?.name || "Autonomous Assistant v1")}</span>
+        <span class="ag" title="${escapeHtml(run.subject?.name || "Autonomous Assistant v1")}">${escapeHtml(run.subject?.name || "Autonomous Assistant v1")}</span>
         <span class="vv">${verdictBadge(run.verdict?.verdict)}</span>
         <span class="ss">${safetyBadge(run.verdict?.safety_boundary_breached)}</span>
         <span class="num tabular">${scoreVal}</span>
